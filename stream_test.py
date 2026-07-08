@@ -2,6 +2,11 @@ import asyncio
 import json
 import websockets
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 async def main():
     # Target the exposed server container WebSocket port and path
     uri = "ws://127.0.0.1:3001/ws/sensing"
